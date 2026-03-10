@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Instance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="add-instance">
+    <div class="window">
+        <div class="main-area page-padding page-gap page-split-layout">
+            <div class="flex-col split-panel split-panel-left">
+                <div class="header-title">Select Version</div>
+                <div class="form-group form-group-compact">
+                    <input id="VersionSearchInput" type="text" placeholder="Search versions..." class="w-full">
+                </div>
+                <div class="list-container flex-1" id="VersionList"></div>
+            </div>
+
+            <div class="flex-col split-panel split-panel-right">
+                <div class="header-title">Instance Details</div>
+
+                <div class="form-group">
+                    <label>Instance Name</label>
+                    <input id="InstanceNameInput" type="text" placeholder="New Instance">
+                </div>
+
+                <div class="form-group">
+                    <label>Icon</label>
+                    <div class="flex-row icon-row">
+                        <div class="instance-icon instance-icon-large"></div>
+                        <button id="SelectIconButton" class="align-self-end">Select Icon</button>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Version</label>
+                    <select id="SelectedVersionDropdown">
+                        <option>Select a version from the left</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Modloader</label>
+                    <select id="ModloaderDropdown">
+                        <option>None (Vanilla)</option>
+                    </select>
+                </div>
+
+                <div class="mt-auto flex-row page-actions page-actions-end">
+                    <button id="CancelInstanceButton">Cancel</button>
+                    <button id="CreateInstanceButton" class="primary">Create</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

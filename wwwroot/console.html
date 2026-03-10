@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instance Console</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="console">
+    <div class="window">
+        <div class="main-area w-full h-full flex-col page-zero-gap">
+            <div class="top-bar">
+                <div class="header-title">Instance Console</div>
+                <div class="bottom-bar-right">
+                    <button id="ClearConsoleButton">Clear</button>
+                    <button id="CopyConsoleButton">Copy All</button>
+                </div>
+            </div>
+            <div class="content-body page-inner-padding-small flex-1 page-display-flex">
+                <div class="console-log flex-1 w-full h-full" id="StandaloneConsoleLog"></div>
+            </div>
+            <div class="bottom-bar page-actions page-actions-end">
+                <button id="CloseWindowButton">Close</button>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

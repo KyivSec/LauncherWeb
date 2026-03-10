@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Launcher</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="index">
+    <div class="window">
+        <aside class="sidebar">
+            <div class="sidebar-section">
+                <label class="sidebar-title">View</label>
+                <select id="FoldersDropdown" class="w-full mb-1">
+                    <option value="all">All Instances</option>
+                </select>
+            </div>
+
+            <div class="sidebar-content">
+                <div class="sidebar-title">Instances</div>
+                <div class="list-container" id="SidebarInstanceList"></div>
+            </div>
+
+            <div class="sidebar-section mt-auto">
+                <button id="AddInstanceButton" class="w-full mb-1">Add Instance</button>
+                <button id="OpenSettingsButton" class="w-full">Settings</button>
+            </div>
+        </aside>
+
+        <main class="main-area">
+            <div class="content-body">
+                <div class="instance-grid" id="InstanceGrid"></div>
+            </div>
+
+            <div class="bottom-bar">
+                <button id="LaunchButton" class="primary">Launch</button>
+                <button id="EditInstanceButton">Edit</button>
+                <button id="DeleteInstanceButton" class="danger">Delete</button>
+                <div class="bottom-bar-right">
+                    <button id="OpenConsoleButton">Console</button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
